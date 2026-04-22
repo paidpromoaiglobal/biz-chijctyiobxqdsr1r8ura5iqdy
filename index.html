@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1A6FA8">
+<title>The Smiling Teeth - Best Multispeciality Dental Clinic in Peelamedu, Coimbatore</title>
+<meta name="description" content="Visit The Smiling Teeth, a top-rated multispeciality dental clinic in Peelamedu, Coimbatore. Rated 4.9/5, offering braces, implants, extractions, crowns &amp; more. Book your appointment today with Dr. Rajasekar &amp; Dr. Suchitra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:#1e293b;background:#fff;-webkit-font-smoothing:antialiased}
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:9999;background:#25d366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.45);text-decoration:none;transition:transform .2s}.wa-float:hover{transform:scale(1.1)}
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:900;background:rgba(255,255,255,0.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,0,0,0.06);padding:0 5vw;display:flex;align-items:center;justify-content:space-between;height:60px;transition:box-shadow .3s}
+.nav-brand{font-weight:700;font-size:1rem;color:#1A6FA8;max-width:55%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-cta{background:#1A6FA8;color:#fff;padding:9px 20px;border-radius:50px;text-decoration:none;font-size:.85rem;font-weight:600;white-space:nowrap;flex-shrink:0}
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.hero-parallax{position:absolute;inset:-20%;width:140%;height:140%;background-image:url('https://images.unsplash.com/photo-1551076805-e1869033e561?w=1600&q=85&fit=crop&auto=format');background-size:cover;background-position:center;will-change:transform}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(160deg,#1A6FA8ee 0%,#1A6FA899 50%,#E8F4FBbb 100%)}
+.hero-inner{position:relative;z-index:2;padding:100px 24px 60px;color:#fff;max-width:680px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);padding:6px 16px;border-radius:50px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:24px;backdrop-filter:blur(4px)}
+.hero h1{font-size:clamp(1.9rem,5vw,3rem);font-weight:700;line-height:1.15;margin-bottom:16px;letter-spacing:-.02em}
+.hero p{font-size:clamp(1rem,2.5vw,1.15rem);opacity:.88;line-height:1.65;margin-bottom:32px;max-width:520px;margin-left:auto;margin-right:auto}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:#F0A500;color:#fff;padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem;transition:opacity .2s}
+.btn-ghost{background:rgba(255,255,255,0.12);border:1.5px solid rgba(255,255,255,0.5);color:#fff;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:500;font-size:.95rem}
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;box-shadow:0 4px 24px rgba(0,0,0,0.08)}
+.stat{padding:22px 16px;text-align:center;border-right:1px solid #f1f5f9}
+.stat:last-child{border:none}
+.stat-n{font-size:1.7rem;font-weight:700;color:#1A6FA8;line-height:1}
+.stat-l{font-size:.72rem;color:#94a3b8;text-transform:uppercase;letter-spacing:.07em;margin-top:4px}
+/* SECTIONS */
+section{padding:64px 5vw}
+.container{max-width:960px;margin:0 auto}
+.sec-head{text-align:center;margin-bottom:40px}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:700;color:#0f172a;margin-bottom:8px}
+.sec-head p{color:#64748b;font-size:.95rem}
+/* ABOUT */
+.about-wrap{display:grid;grid-template-columns:1fr;gap:32px}
+@media(min-width:768px){.about-wrap{grid-template-columns:1fr 1fr;align-items:center}}
+.about-img-wrap{position:relative;border-radius:16px;overflow:hidden}
+.about-img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.about-badge{position:absolute;bottom:16px;left:16px;background:#1A6FA8;color:#fff;padding:10px 16px;border-radius:8px;font-size:.82rem;font-weight:600}
+.about-text h2{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:700;color:#0f172a;margin-bottom:16px;text-align:left}
+.about-text p{color:#475569;line-height:1.8;margin-bottom:12px;font-size:.95rem}
+.hl-list{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:6px}
+.hl-list li{padding:8px 12px 8px 32px;position:relative;background:#f8fafc;border-radius:6px;color:#334155;font-size:.88rem}
+.hl-list li:before{content:'✓';color:#F0A500;position:absolute;left:10px;font-weight:700}
+/* SERVICES */
+.services-bg{background:#f8fafc}
+.svc-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:480px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc-card{background:#fff;border-radius:12px;padding:24px;border:1px solid #e2e8f0;position:relative;transition:transform .2s,box-shadow .2s}
+.svc-card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,.07)}
+.svc-dot{width:36px;height:36px;background:#1A6FA818;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;color:#1A6FA8;font-size:1.1rem}
+.svc-card h3{font-weight:600;color:#0f172a;margin-bottom:8px;font-size:.97rem}
+.svc-card p{color:#64748b;font-size:.87rem;line-height:1.6}
+/* PARALLAX STRIP */
+.parallax-strip{position:relative;min-height:320px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.parallax-strip-bg{position:absolute;inset:-20%;width:140%;height:140%;background-image:url('https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?w=1200&q=80&fit=crop&auto=format');background-size:cover;background-position:center;will-change:transform}
+.parallax-strip-overlay{position:absolute;inset:0;background:#1A6FA8dd}
+.parallax-strip-content{position:relative;z-index:2;text-align:center;color:#fff;padding:48px 24px}
+.parallax-strip-content h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:700;margin-bottom:12px}
+.parallax-strip-content p{opacity:.85;max-width:560px;margin:0 auto 28px;font-size:1rem}
+/* GALLERY */
+.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:600px){.gallery-grid{grid-template-columns:repeat(3,1fr)}}
+.gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;transition:opacity .3s}
+.gallery-grid img:hover{opacity:.88}
+/* REVIEWS */
+.reviews-bg{background:#0f172a}
+.rv-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:36px}
+@media(min-width:640px){.rv-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.rv-grid{grid-template-columns:repeat(3,1fr)}}
+.rv-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:22px}
+.rv-stars{color:#fbbf24;font-size:1rem;margin-bottom:10px}
+.rv-text{color:rgba(255,255,255,.72);font-size:.9rem;line-height:1.7;font-style:italic;margin-bottom:14px}
+.rv-author{color:rgba(255,255,255,.5);font-size:.82rem;font-weight:600}
+/* CONTACT */
+.contact-wrap{display:grid;grid-template-columns:1fr;gap:24px}
+@media(min-width:768px){.contact-wrap{grid-template-columns:1fr 1fr}}
+.contact-info{display:flex;flex-direction:column;gap:16px}
+.ci-item{display:flex;gap:14px;align-items:flex-start}
+.ci-icon{width:42px;height:42px;background:#1A6FA815;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.ci-item h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;color:#94a3b8;margin-bottom:4px}
+.ci-item a{color:#1A6FA8;text-decoration:none;font-weight:600;font-size:.95rem}
+.ci-item p{color:#475569;font-size:.9rem}
+.contact-cta{background:#1A6FA8;border-radius:16px;padding:32px;color:#fff;display:flex;flex-direction:column;gap:16px;justify-content:center}
+.contact-cta h3{font-size:1.3rem;font-weight:700}
+.contact-cta p{opacity:.8;font-size:.9rem}
+.cta-btn-white{background:#fff;color:#1A6FA8;padding:13px 28px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.92rem;display:inline-block;text-align:center}
+.cta-btn-outline{border:1.5px solid rgba(255,255,255,.5);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-size:.92rem;display:inline-block;text-align:center;margin-top:8px}
+footer{background:#020617;color:#475569;text-align:center;padding:22px 16px;font-size:.8rem}
+</style>
+</head>
+<body>
+<nav>
+  <span class="nav-brand">The Smiling Teeth - A Multispeciality Dental Clinic</span>
+  <a href="https://wa.me/917708009843?text=Hello%2C%20I%20found%20The%20Smiling%20Teeth%20Dental%20Clinic%20online%20and%20would%20like%20to%20book%20an%20appointment.%20Could%20you%20please%20let%20me%20know%20the%20available%20slots%3F" class="nav-cta">💬 WhatsApp</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-parallax" id="hp"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow">⭐ 4.9/5 &nbsp;·&nbsp; Google Rated</div>
+    <h1>Your Smile Deserves the Best Care</h1>
+    <p>Experience gentle, expert dental care at Coimbatore's most trusted multispeciality clinic — where every smile is treated with precision and compassion.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/917708009843?text=Hello%2C%20I%20found%20The%20Smiling%20Teeth%20Dental%20Clinic%20online%20and%20would%20like%20to%20book%20an%20appointment.%20Could%20you%20please%20let%20me%20know%20the%20available%20slots%3F" class="btn-primary">Book Your Appointment Today</a>
+      <a href="tel:077080 09843" class="btn-ghost">📞 Call Now</a>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="stat-n">4.9/5</div><div class="stat-l">Rating</div></div>
+  <div class="stat"><div class="stat-n">Trusted</div><div class="stat-l">By Locals</div></div>
+  <div class="stat"><div class="stat-n">100%</div><div class="stat-l">Trusted</div></div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="about-wrap">
+      <div class="about-img-wrap">
+        <img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=1200&photo_reference=AU_ZVEEdsV0mCpzsiKJTrnP2CP-vy4Scd54CwoGhOSVH_oy7AzmZOezYk8mev9TUL6Q5tg6JS_XjCeZBGRkVX_Y6Wf-6P20OB34hNnrj6TeXRSKRNn4dhjukzTEWSXHHWk6mChO2sRLXOAzXsk_NmyML1I855LeCr3Ax2fDgY9tYvYfg2gZEC7-StihRjHMCNQxiwBufgADSJC6dOI74vTTFoJmZPDwEg9NnFceZ52SJo9RRaEOdz1F78F8AzbKMtiG-fRL72IvahfiF1dc608dLiJTV0bVPCkduPaaO9Ub9dFE&key=AIzaSyC_ivUff6pQaag6HCBj5_PO3mk1G6kCKKs" alt="The Smiling Teeth - A Multispeciality Dental Clinic" class="about-img" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1551076805-e1869033e561?w=1600&q=85&fit=crop&auto=format'">
+        <div class="about-badge">✓ Verified Business</div>
+      </div>
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>The Smiling Teeth is a premier multispeciality dental clinic located in Peelamedu, Coimbatore, dedicated to delivering world-class dental care in a calm and welcoming environment. Led by the highly acclaimed Dr. Rajasekar and Dr. Suchitra, our clinic has built a reputation for combining technical excellence with a deeply patient-friendly approach. Whether you are visiting us for a routine check-up or a complex procedure, you will always feel safe, informed, and cared for.</p><p>Since our inception, we have treated patients from across Tamil Nadu and beyond — including patients referred from other states — a testament to the trust and results we consistently deliver. From orthodontics and tooth extractions to bridges and restorations, our team handles every case with the utmost dedication. Rated 4.9 out of 5 by our valued patients, we take pride in making dental visits a comfortable and positive experience for all age groups.</p>
+        <ul class="hl-list"><li>Rated 4.9/5 — One of Coimbatore's Highest-Rated Dental Clinics</li><li>Expert Dentists: Dr. Rajasekar &amp; Dr. Suchitra with Years of Multispeciality Experience</li><li>Gentle, Patient-First Approach — Ideal for Anxious and First-Time Patients</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services-bg">
+  <div class="container">
+    <div class="sec-head"><h2>Our Services</h2><p>What we offer</p></div>
+    <div class="svc-grid"><div class="svc-card"><div class="svc-dot">🏥</div><h3>General Dentistry</h3><p>Comprehensive oral health check-ups, cleanings, and preventive treatments to keep your teeth and gums healthy.</p></div><div class="svc-card"><div class="svc-dot">💊</div><h3>Tooth Extraction</h3><p>Safe and gentle extraction of damaged or impacted teeth, including complex molar removals, performed with full patient comfort in mind.</p></div><div class="svc-card"><div class="svc-dot">🩺</div><h3>Dental Bridges &amp; Crowns</h3><p>High-quality fixed dental bridges and crowns to restore missing or damaged teeth, delivering both function and aesthetics.</p></div><div class="svc-card"><div class="svc-dot">📋</div><h3>Orthodontics &amp; Braces</h3><p>Traditional and modern braces to correct misaligned teeth and bite issues for children, teenagers, and adults.</p></div><div class="svc-card"><div class="svc-dot">💡</div><h3>Restorative Dentistry</h3><p>Fillings, root canal treatments, and other restorative procedures to repair and preserve your natural teeth.</p></div><div class="svc-card"><div class="svc-dot">⚕️</div><h3>Cosmetic Dentistry</h3><p>Smile enhancement treatments including teeth whitening and aesthetic corrections to give you a confident, beautiful smile.</p></div><div class="svc-card"><div class="svc-dot">✦</div><h3>Dental Implants</h3><p>Permanent and natural-looking tooth replacement solutions using advanced implant technology for long-lasting results.</p></div><div class="svc-card"><div class="svc-dot">✦</div><h3>Paediatric Dentistry</h3><p>Child-friendly dental care designed to make young patients feel comfortable and develop healthy oral hygiene habits early.</p></div></div>
+  </div>
+</section>
+
+<div class="parallax-strip">
+  <div class="parallax-strip-bg" id="ps"></div>
+  <div class="parallax-strip-overlay"></div>
+  <div class="parallax-strip-content">
+    <h2>Ready to Get Started?</h2>
+    <p>57, Fourth Cross Rd, Periyar Nagar, Kalluri Nagar, Peelamedu, Coimbatore, Tamil Nadu 641004, India</p>
+    <a href="https://wa.me/917708009843?text=Hello%2C%20I%20found%20The%20Smiling%20Teeth%20Dental%20Clinic%20online%20and%20would%20like%20to%20book%20an%20appointment.%20Could%20you%20please%20let%20me%20know%20the%20available%20slots%3F" style="background:#F0A500;color:#fff;padding:13px 32px;border-radius:8px;text-decoration:none;font-weight:700">💬 WhatsApp Us Now</a>
+  </div>
+</div>
+
+<section><div class="container"><div class="sec-head"><h2>Our Clinic</h2><p>A look inside</p></div><div class="gallery-grid"><img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=1200&photo_reference=AU_ZVEEdsV0mCpzsiKJTrnP2CP-vy4Scd54CwoGhOSVH_oy7AzmZOezYk8mev9TUL6Q5tg6JS_XjCeZBGRkVX_Y6Wf-6P20OB34hNnrj6TeXRSKRNn4dhjukzTEWSXHHWk6mChO2sRLXOAzXsk_NmyML1I855LeCr3Ax2fDgY9tYvYfg2gZEC7-StihRjHMCNQxiwBufgADSJC6dOI74vTTFoJmZPDwEg9NnFceZ52SJo9RRaEOdz1F78F8AzbKMtiG-fRL72IvahfiF1dc608dLiJTV0bVPCkduPaaO9Ub9dFE&key=AIzaSyC_ivUff6pQaag6HCBj5_PO3mk1G6kCKKs" alt="The Smiling Teeth - A Multispeciality Dental Clinic" loading="lazy" onerror="this.parentElement.remove()"><img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=1200&photo_reference=AU_ZVEH9fDJF_FdKeaI7DFdjDwYQW25zZJKNw-pQw5j5BZ5iMR4eKkOJIpfP2OwdiokJlBvofUXUz57tLiJCYeae_zNagYIbAC2LCpBNe6F1xC1BbsgtDtpa0V4HXsX9Af5pVBRCxre_3kfUhJJjZPsJqDhZQdD9sMCjMgLSAnoaU4zulWCF0FQ73DUcVU8FX732rFCw9spWMJYJF7Plgk-QznjxkHeQXaUP0_lZIQE_LvpG_7CtMJD-1oq-J57SA8qTCVZBG8LdXEKEwFsAHxOQL2ILcUVAJnhz96xk4S7aRrAt5WCrR7woMhRIa_AIsHBkQZDp_hknkKYgB1jjlIvXm_j5KGELQpTj7xwYKVZT14Y7b-KE_0vWjUvGiIkg4MBWUxkRDT-GrUkbwOjeD7dJZf9e0aNBDrEXpcRdVPpqDl3N8A&key=AIzaSyC_ivUff6pQaag6HCBj5_PO3mk1G6kCKKs" alt="The Smiling Teeth - A Multispeciality Dental Clinic" loading="lazy" onerror="this.parentElement.remove()"><img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=1200&photo_reference=AU_ZVEFSa7jRORHU5voAN6ki-i0ZY9wZ2Ur_DTCAiTq3En8ewLFwEFlMdjTvz8VHte0gRfm3KB4NpmWv1lL5EPOcIImCwyvxQl1lOpQQkLwiDsxt409XkSKIq8McfPH0eEypME2oSAqNlorltRVuMJ3EPL5MYuqBWxHQwe7Dqrrg4wM2dap04ebyXcZeBG7CGmNJO_0f2AQp288ymbxrYECVDXiiPGFMP6NEtwZe2HGnBRWv_EdqMyBD0tXkUYWbgYS1LUr3OYa8Ol4wX1aPDxLKjIENvr4PTgfWmpQ9J0VxGl8&key=AIzaSyC_ivUff6pQaag6HCBj5_PO3mk1G6kCKKs" alt="The Smiling Teeth - A Multispeciality Dental Clinic" loading="lazy" onerror="this.parentElement.remove()"><img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=1200&photo_reference=AU_ZVEEnhlTU6JRYquPpr9rF-pNPYV0UQPzxNvc3V6rWNXzh0bbZdI6Ac9z5YcV79_PY7okaRrMN36H5XbpJEBl43vqkCyZuUYRCGfvHYbcTqxZQtI-AS8izAzeAmjYbiL_2DjU_ubyZS2-SqtJs15TFx8TdvfYy9kZpabib9CoZgI9M0P0m-W6-d5zULjG62w8QS2Nqvs7asdwm9yJatFV0CgBaIH5sPmp6zedbDxdQui92k9so2mecjWAMsQJ9Xro3QEX-wiXVIKwy9TsS5HUHZM_q_ytyVI4QQCFg4EOqOwY4UHsrE-uCz4Kby-oBsQiU35Vq2MiA16JQLMZ31cT9YHYhxG7pjlY8UPPsSDYov9rEe3WM-Wee1OJ2QBXnVfqydiMy50T1VppDRVXGW-GpId9qPdtcaSF4cK5G7rLA4_CnDZ_m&key=AIzaSyC_ivUff6pQaag6HCBj5_PO3mk1G6kCKKs" alt="The Smiling Teeth - A Multispeciality Dental Clinic" loading="lazy" onerror="this.parentElement.remove()"><img src="https://maps.googleapis.com/maps/api/place/photo?maxwidth=1200&photo_reference=AU_ZVEGNW7190hiwME4eirhoHU4M_0foZhl8ODVhxwIAWL5ct_MH4M4D0YOpjMYkTQhk9L8F6nGNPXR5JbiM-ll3i09VvvMz-rsujJIEquiEzdirUf-LoDfhOvwAM03VWfQo19AqME-MIqqVd9mktPzX1MhYUQpFQfBP4EjWab-IvjDtqzjXK5zy8JaYEmDLa-RpX9h_33Jn1P49tsmGWNrHBPJr1W8KfHpyQB7dK6bAG6wN8qzqnUOUKEHY9XolKA45NUIL9Fz1co6-1ryLWfQ3o3zEXqNhQ50IgV8gwVXrvPg&key=AIzaSyC_ivUff6pQaag6HCBj5_PO3mk1G6kCKKs" alt="The Smiling Teeth - A Multispeciality Dental Clinic" loading="lazy" onerror="this.parentElement.remove()"></div></div></section>
+
+<section class="reviews-bg">
+  <div class="container">
+    <div class="sec-head"><h2 style="color:#fff">What Clients Say</h2><p style="color:rgba(255,255,255,.5)">Real reviews from real patients</p></div>
+    <div class="rv-grid"><div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">"I can't thank Dr. Rajasekar and Dr. Suchitra enough for their incredible care and expertise. After unsuccessful attempts at other clinics around Coimbatore, I finally found the right place. They are truly the best!"</p><div class="rv-author">— Sandheep Mathanagopal</div></div><div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">"Dr. Rajasekar is genuinely the best dentist I've ever come across. He handles procedures in such a soothing manner. I would highly recommend him to anyone who has developed an aversion to dental visits."</p><div class="rv-author">— Aishwarya Maheshwaran</div></div><div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">"I am an anxiety patient and was very nervous about my molar extraction. The doctor was incredibly kind, explained every step before doing it, and made me feel completely at ease throughout the procedure."</p><div class="rv-author">— Selvarani Jaganathan</div></div><div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">"My first treatment here was for traditional braces back in 2018. Even as an unruly kid, the doctors were endlessly patient with me. Years later, I still trust them completely for all my dental needs."</p><div class="rv-author">— Dhiksha Mathan</div></div><div class="rv-card"><div class="rv-stars">★★★★★</div><p class="rv-text">"A friend from Andhra recommended The Smiling Teeth Clinic and I'm so glad they did. Even during an emergency, the doctors were prompt, professional, and took excellent care of me."</p><div class="rv-author">— Vivek Pulletikurthi</div></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="sec-head"><h2>Contact Us</h2><p>We're here to help</p></div>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <div class="ci-item"><div class="ci-icon">📞</div><div><h4>Phone</h4><a href="tel:077080 09843">077080 09843</a></div></div>
+        <div class="ci-item"><div class="ci-icon">📍</div><div><h4>Address</h4><p>57, Fourth Cross Rd, Periyar Nagar, Kalluri Nagar, Peelamedu, Coimbatore, Tamil Nadu 641004, India</p></div></div>
+        <div class="ci-item"><div class="ci-icon">🕐</div><div><h4>Hours</h4><p>Monday: 9:45 AM – 1:45 PM, 4:00 – 8:00 PM | Tuesday: 9:45 AM – 1:45 PM, 4:00 – 8:00 PM | Wednesday: 9:45 AM – 1:45 PM, 4:00 – 8:00 PM | Thursday: 9:45 AM – 1:45 PM, 4:00 – 8:00 PM | Friday: 9:45 AM – 1:45 PM, 4:00 – 8:00 PM | Saturday: 9:45 AM – 1:45 PM, 4:00 – 8:00 PM | Sunday: Closed</p></div></div>
+        <div class="ci-item"><div class="ci-icon">🗺️</div><div><h4>Maps</h4><a href="https://maps.google.com/?cid=15438729498227253205" style="color:#1A6FA8;text-decoration:none;font-weight:600;font-size:.95rem">View on Google Maps</a></div></div>
+      </div>
+      <div class="contact-cta">
+        <h3>Book an Appointment</h3>
+        <p>Get in touch with us today. We respond within minutes on WhatsApp.</p>
+        <a href="https://wa.me/917708009843?text=Hello%2C%20I%20found%20The%20Smiling%20Teeth%20Dental%20Clinic%20online%20and%20would%20like%20to%20book%20an%20appointment.%20Could%20you%20please%20let%20me%20know%20the%20available%20slots%3F" class="cta-btn-white">💬 Chat on WhatsApp</a>
+        <a href="tel:077080 09843" class="cta-btn-outline">📞 077080 09843</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 The Smiling Teeth - A Multispeciality Dental Clinic · 57, Fourth Cross Rd, Periyar Nagar, Kalluri Nagar, Peelamedu, Coimbatore, Tamil Nadu 641004, India</footer>
+<a href="https://wa.me/917708009843?text=Hello%2C%20I%20found%20The%20Smiling%20Teeth%20Dental%20Clinic%20online%20and%20would%20like%20to%20book%20an%20appointment.%20Could%20you%20please%20let%20me%20know%20the%20available%20slots%3F" class="wa-float" title="Chat on WhatsApp" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<script>
+// Parallax on scroll (desktop only)
+if(window.innerWidth > 768){
+  const hp=document.getElementById('hp'),ps=document.getElementById('ps');
+  window.addEventListener('scroll',()=>{
+    const y=window.scrollY;
+    if(hp)hp.style.transform='translateY('+y*.3+'px)';
+    if(ps){const r=ps.closest('.parallax-strip').getBoundingClientRect();ps.style.transform='translateY('+(r.top*.2)+'px)'}
+  },{passive:true});
+}
+</script>
+</body></html>
